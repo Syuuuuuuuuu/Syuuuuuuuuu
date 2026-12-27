@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 550" width="1080" height="550" role="img" aria-labelledby="title desc">
+  <title id="title">Shayne · AI 生态架构</title>
+  <desc id="desc">以 Agent Runtime 为核心，应用提交任务，检索和记忆提供上下文，模型与工具执行任务，人工反馈和评测验证结果。权限、配额和审计覆盖全过程。</desc>
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#172637"/>
+    </pattern>
+    <radialGradient id="light">
+      <stop stop-color="#00d4ff" stop-opacity=".21"/>
+      <stop offset="1" stop-color="#00d4ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x2="1" y2="1">
+      <stop stop-color="#85f6ff"/><stop offset=".55" stop-color="#00c9ef"/><stop offset="1" stop-color="#9272ff"/>
+    </linearGradient>
+    <path id="links" d="M333 156h38l45 65h34 M333 368h38l45-65h34 M747 156h-38l-45 65h-34 M747 368h-38l-45-65h-34"/>
+    <style>
+      text{font-family:system-ui,'Microsoft YaHei',sans-serif;fill:#eaf5ff}
+      .label{font:600 16px 'Cascadia Mono',monospace;letter-spacing:2px;fill:currentColor}
+      .name{font-size:26px;font-weight:700}
+      .detail{font-size:19px;fill:#b3c7df}
+      .panel{fill:#0c1725;stroke:currentColor;stroke-opacity:.52}
+      .icon{stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;fill:none}
+      @media (prefers-reduced-motion:no-preference){
+        .pulse{animation:travel 4s linear infinite}
+        @keyframes travel{to{stroke-dashoffset:-180}}
+      }
+    </style>
+  </defs>
+  <rect width="1080" height="550" rx="20" fill="#070d16"/>
+  <rect width="1080" height="550" rx="20" fill="url(#grid)"/>
+  <circle cx="540" cy="262" r="255" fill="url(#light)"/>
+  <g class="label" color="#29dcff">
+    <text class="label" x="38" y="46">SHAYNE / AI ECOSYSTEM</text>
+    <path d="M325 40H797" stroke="#244357"/>
+    <text class="label" x="1042" y="46" text-anchor="end">REFERENCE ARCHITECTURE</text>
+  </g>
+  <g fill="none" stroke-width="2">
+    <use href="#links" stroke="#285b77"/>
+    <use href="#links" stroke="#5feaff" stroke-dasharray="14 166" class="pulse"/>
+    <circle cx="540" cy="262" r="148" stroke="#29506a" stroke-dasharray="2 9" stroke-width="6"/>
+    <circle cx="540" cy="262" r="131" stroke="#20607a"/>
+    <path d="M540 131a131 131 0 0 1 114 66M540 393a131 131 0 0 1-114-66" stroke="#4ae7ff" stroke-width="4"/>
+    <circle cx="540" cy="262" r="116" fill="#091b2b" stroke="url(#rim)"/>
+  </g>
+  <g text-anchor="middle" color="#45e5ff">
+    <g class="icon" transform="translate(540 206)">
+      <path d="M0-20 23-8 0 4-23-8Z M-23 1 0 13 23 1 M-23 10 0 22 23 10"/>
+    </g>
+    <text x="540" y="267" font-size="31" font-weight="800">Agent</text>
+    <text x="540" y="300" font-size="31" font-weight="800">Runtime</text>
+    <text class="label" x="540" y="335">HARNESS</text>
+  </g>
+  <g transform="translate(34 86)" color="#54deff">
+    <rect width="299" height="140" rx="14" class="panel"/>
+    <text class="label" x="22" y="34">01 / APPLICATIONS</text>
+    <g transform="translate(263 32)" class="icon"><path d="M-14-11H14V7H-3L-11 14V7H-14Z M-6-2H6"/></g>
+    <text class="name" x="22" y="78">应用与交互</text>
+    <text class="detail" x="22" y="114">课程咨询 · 深度调研</text>
+  </g>
+  <g transform="translate(747 86)" color="#ac9aff">
+    <rect width="299" height="140" rx="14" class="panel"/>
+    <text class="label" x="22" y="34">02 / CONTEXT</text>
+    <g transform="translate(263 32)" class="icon"><circle cy="-11" r="4"/><circle cx="-12" cy="10" r="4"/><circle cx="12" cy="10" r="4"/><path d="M-2-7-10 6M2-7 10 6M-8 10H8"/></g>
+    <text class="name" x="22" y="78">知识与记忆</text>
+    <text class="detail" x="22" y="114">混合检索 · 重排 · 图谱</text>
+  </g>
+  <g transform="translate(747 298)" color="#ffbe77">
+    <rect width="299" height="140" rx="14" class="panel"/>
+    <text class="label" x="22" y="34">03 / EXECUTION</text>
+    <g transform="translate(263 32)" class="icon"><path d="M-7-8-15 0-7 8M7-8 15 0 7 8M3-13-3 13"/></g>
+    <text class="name" x="22" y="78">模型与工具</text>
+    <text class="detail" x="22" y="114">模型路由 · MCP · 工作流</text>
+  </g>
+  <g transform="translate(34 298)" color="#59ecba">
+    <rect width="299" height="140" rx="14" class="panel"/>
+    <text class="label" x="22" y="34">04 / FEEDBACK</text>
+    <g transform="translate(263 32)" class="icon"><circle r="14"/><path d="M-6 0-1 5 7-5"/></g>
+    <text class="name" x="22" y="78">评测与反馈</text>
+    <text class="detail" x="22" y="114">轨迹回放 · 人工纠偏</text>
+  </g>
+  <g transform="translate(34 468)" color="#78d9fa">
+    <rect width="1012" height="58" rx="12" fill="#0d2030" stroke="#234056"/>
+    <path class="icon" d="M34 15l12 5v9q0 8-12 14-12-6-12-14v-9Z M29 28l4 4 6-7"/>
+    <text class="label" x="64" y="35">GOVERNANCE</text>
+    <text class="detail" x="252" y="36">租户隔离</text>
+    <text class="detail" x="462" y="36">权限控制</text>
+    <text class="detail" x="672" y="36">用量配额</text>
+    <text class="detail" x="882" y="36">调用审计</text>
+  </g>
+</svg>
